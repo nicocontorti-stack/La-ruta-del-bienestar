@@ -8,6 +8,21 @@
     {
       "id": "ganar-amigos",
       "total": 30
+    },
+    {
+      "id": "gana-la-guerra-en-tu-mente-resumen",
+      "categoria": "autoayuda",
+      "icono": "🎧",
+      "titulo": "Gana la guerra en tu mente (resumen)",
+      "autor": "Craig Groeschel",
+      "total": 1,
+      "base": "/audiolibros/gana-la-guerra-en-tu-mente-resumen/",
+      "unidad": "Audio",
+      "unidades": "audios",
+      "archivo": "audio-",
+      "nota": "Audio completo. 🌿",
+      "completo": true,
+      "duracion": "6 min"
     }
   ]
 }
